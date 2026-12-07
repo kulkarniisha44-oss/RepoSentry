@@ -1,0 +1,133 @@
+
+.reposentry-workspace {
+  min-height: 100vh;
+  background: #0b1220;
+}
+
+.reposentry-workspace-bar {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  min-height: 66px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 27px;
+  border-bottom: 1px solid #27354a;
+  background: #101a29;
+}
+
+.reposentry-workspace-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reposentry-workspace-logo {
+  display: flex;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #315b87;
+  border-radius: 10px;
+  background: #193451;
+  color: #80b9ff;
+}
+
+.reposentry-workspace-brand strong,
+.reposentry-workspace-brand span {
+  display: block;
+}
+
+.reposentry-workspace-brand strong {
+  color: #eff5fd;
+  font-size: 14px;
+  letter-spacing: 0.2px;
+}
+
+.reposentry-workspace-brand span {
+  margin-top: 3px;
+  color: #8396ae;
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.reposentry-workspace-nav {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.reposentry-workspace-nav button {
+  display: inline-flex;
+  min-height: 37px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 13px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: #9cacc0;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 650;
+  transition: 0.18s ease;
+}
+
+.reposentry-workspace-nav button:hover {
+  background: #1b2b40;
+  color: #e7effa;
+}
+
+.reposentry-workspace-nav button.selected {
+  border-color: #345b85;
+  background: #1b3552;
+  color: #9dcaff;
+}
+
+.reposentry-workspace-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #91a3b8;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.7px;
+}
+
+.reposentry-workspace-status span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #43c99e;
+  box-shadow: 0 0 9px #43c99e88;
+}
+
+.reposentry-workspace-content {
+  min-height: calc(100vh - 66px);
+}
+
+@media (max-width: 650px) {
+  .reposentry-workspace-bar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 14px;
+  }
+
+  .reposentry-workspace-status {
+    display: none;
+  }
+
+  .reposentry-workspace-nav {
+    margin-left: auto;
+  }
+
+  .reposentry-workspace-nav button {
+    padding: 0 9px;
+    font-size: 10px;
+  }
+}
